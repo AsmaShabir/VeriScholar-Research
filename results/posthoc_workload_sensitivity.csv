@@ -1,0 +1,5 @@
+configuration,average_nli_pairs
+initial_hybrid,5.0
+direct_sentence_verification,82.62666666666667
+always_two_stage,87.62666666666667
+combined_adaptive,28.546666666666667

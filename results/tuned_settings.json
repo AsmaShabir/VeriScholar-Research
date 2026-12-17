@@ -1,0 +1,13 @@
+{
+  "evidence_thresholds": {
+    "bm25": 0.5,
+    "dense": 0.5,
+    "hybrid": 0.5,
+    "always_verify": 0.8
+  },
+  "primary_budget": 0.3,
+  "combined_alpha": 0.75,
+  "uncertainty_method": "distance_from_evidence_threshold",
+  "selection_method": "offline_top_budget",
+  "training_claims": 809
+}

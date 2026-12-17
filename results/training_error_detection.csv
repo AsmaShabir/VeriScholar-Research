@@ -1,0 +1,6 @@
+strategy,alpha,error_detection_auc
+confidence,1.0,0.5458856076690471
+disagreement,0.0,0.4357266936884771
+combined,0.25,0.44820819661584
+combined,0.5,0.47225760792639776
+combined,0.75,0.513047674194171

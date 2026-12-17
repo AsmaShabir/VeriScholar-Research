@@ -1,8 +1,18 @@
 cff-version: 1.2.0
-message: "If you use VeriScholar, please cite this research."
-title: "VeriScholar: Evaluating Retrieval Disagreement and Uncertainty for Resource-Efficient Scientific Claim Verification"
+message: "If you use VeriScholar, please cite the research preprint."
+title: "VeriScholar Research"
 authors:
   - given-names: Asma
     family-names: Shabbir
 version: "1.0.0"
 date-released: 2026-12-17
+url: "https://github.com/AsmaShabir/VeriScholar-Research"
+preferred-citation:
+  type: report
+  title: "VeriScholar: Evaluating Retrieval Disagreement and Uncertainty for Resource-Efficient Scientific Claim Verification"
+  authors:
+    - given-names: Asma
+      family-names: Shabbir
+  year: 2026
+  doi: "10.5281/zenodo.25331693"
+  url: "https://doi.org/10.5281/zenodo.25331693"

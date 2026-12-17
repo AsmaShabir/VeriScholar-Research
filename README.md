@@ -1,5 +1,9 @@
 # VeriScholar
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25331693.svg)](https://doi.org/10.5281/zenodo.25331693)
+
+**Research preprint:** [Published on Zenodo](https://doi.org/10.5281/zenodo.25331693)
+
 ### Evaluating Retrieval Disagreement and Uncertainty for Resource-Efficient Scientific Claim Verification
 
 **Author:** Asma Shabbir  
